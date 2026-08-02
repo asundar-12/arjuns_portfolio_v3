@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Résumé for software engineer Arjun Sundaram." />
+    <title>Résumé — Arjun Sundaram</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="bg-ink font-sans text-paper antialiased">
+    <header class="border-b border-white/10 print:hidden">
+      <div class="container-page flex h-18 items-center justify-between">
+        <a href="./" class="font-mono text-sm text-gold">← Back to portfolio</a>
+        <button class="button py-2" type="button" onclick="window.print()">Print / Save PDF</button>
+      </div>
+    </header>
+    <main class="mx-auto max-w-4xl px-6 py-14 sm:px-10 print:max-w-none print:bg-white print:p-0 print:text-black">
+      <section class="border-b border-white/15 pb-8 print:border-black/20">
+        <h1 class="text-4xl font-semibold tracking-tight">Arjun Sundaram</h1>
+        <p class="mt-3 text-muted print:text-black/70">Software Engineer · AI, Cloud &amp; Full-Stack Systems</p>
+        <div class="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm text-gold print:text-black">
+          <a href="mailto:arjunsundaram3@gmail.com">arjunsundaram3@gmail.com</a>
+          <a href="tel:+15718882122">+1 571-888-2122</a>
+          <a href="https://github.com/asundar-12">github.com/asundar-12</a>
+          <a href="https://www.linkedin.com/in/arjun-sundaram/">LinkedIn</a>
+        </div>
+      </section>
+
+      <section class="py-8">
+        <h2 class="eyebrow print:text-black">Experience</h2>
+        <div class="mt-5">
+          <div class="flex flex-col justify-between gap-1 sm:flex-row">
+            <div>
+              <h3 class="text-xl font-semibold">Fannie Mae</h3>
+              <p class="text-green print:text-black">Software Engineer · Reston, VA</p>
+            </div>
+            <p class="font-mono text-sm text-gold print:text-black">July 2024 — Present</p>
+          </div>
+          <ul class="mt-5 list-disc space-y-3 pl-5 leading-7 text-muted marker:text-green print:text-black/80">
+            <li>Built an AI-powered IAM Policy Engine Assistant using LangGraph, Python, and Claude with more than 25 reusable workflows for policy creation, reviews, approvals, and releases.</li>
+            <li>Engineered a multi-agent chatbot with natural language-to-SQL, multi-format ingestion, RAG, embeddings, vector search, Amazon Bedrock knowledge bases, and SageMaker workflows.</li>
+            <li>Developed the IAM System of Record materializer with Lambda, API Gateway, DynamoDB, and STS-based identity workflows.</li>
+            <li>Built Python, PostgreSQL, TypeScript, and Angular applications with 80% test coverage and a 30% API latency improvement.</li>
+            <li>Automated IAM infrastructure-as-code workflows with Boto3, CloudFormation, StackSets, and CodeCommit, cutting deployment preparation time by 70%.</li>
+            <li>Created role drift detection across more than 100 AWS accounts using Lambda, AWS Config, EventBridge, and CloudWatch, reducing manual audit effort by 60%.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="border-t border-white/15 py-8 print:border-black/20">
+        <h2 class="eyebrow print:text-black">Education</h2>
+        <div class="mt-5 space-y-5">
+          <div class="flex flex-col justify-between gap-1 sm:flex-row">
+            <div>
+              <h3 class="font-semibold">Georgia Institute of Technology</h3>
+              <p class="text-muted print:text-black/70">M.S. Computer Science · Artificial Intelligence</p>
+            </div>
+            <p class="font-mono text-sm text-gold print:text-black">2025 — 2028 expected</p>
+          </div>
+          <div class="flex flex-col justify-between gap-1 sm:flex-row">
+            <div>
+              <h3 class="font-semibold">George Mason University</h3>
+              <p class="text-muted print:text-black/70">B.S. Computer Science</p>
+            </div>
+            <p class="font-mono text-sm text-gold print:text-black">2020 — 2024</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="border-t border-white/15 py-8 print:border-black/20">
+        <h2 class="eyebrow print:text-black">Selected Projects</h2>
+        <div class="mt-5 grid gap-5 sm:grid-cols-2">
+          <div><h3 class="font-semibold">Harmony Acres</h3><p class="mt-1 text-sm leading-6 text-muted print:text-black/70">AI farm subscription platform with RBAC, FastAPI, PostgreSQL, Cognito, Bedrock AgentCore, Next.js, and AWS.</p></div>
+          <div><h3 class="font-semibold">Greenhouse Gas Emissions Predictor</h3><p class="mt-1 text-sm leading-6 text-muted print:text-black/70">End-to-end emissions ML pipeline using scikit-learn, MLflow, DVC, FastAPI, and Docker; achieved R² = 0.951.</p></div>
+          <div><h3 class="font-semibold">SEC RAG Analyzer</h3><p class="mt-1 text-sm leading-6 text-muted print:text-black/70">SEC filings and earnings-transcript assistant with hybrid FAISS/BM25 retrieval, citation validation, and Gemini 2.5 Flash.</p></div>
+          <div><h3 class="font-semibold">Token-Budget Benchmark</h3><p class="mt-1 text-sm leading-6 text-muted print:text-black/70">Roughly 600 Gemini calls comparing five reasoning budgets across CRT, GSM8K, GSM1K, and MATH-500.</p></div>
+        </div>
+      </section>
+
+      <section class="border-t border-white/15 py-8 print:border-black/20">
+        <h2 class="eyebrow print:text-black">Technical Skills</h2>
+        <dl class="mt-5 space-y-3 text-sm leading-6">
+          <div><dt class="font-semibold text-green print:text-black">AI &amp; ML</dt><dd class="text-muted print:text-black/70">LangGraph, RAG, agentic workflows, Claude, Amazon Bedrock, SageMaker, vector search, embeddings, PyTorch, pandas, NumPy, scikit-learn</dd></div>
+          <div><dt class="font-semibold text-green print:text-black">Languages &amp; Data</dt><dd class="text-muted print:text-black/70">Python, TypeScript, SQL, PostgreSQL, MongoDB, REST/gRPC APIs, Node.js</dd></div>
+          <div><dt class="font-semibold text-green print:text-black">Cloud &amp; DevOps</dt><dd class="text-muted print:text-black/70">AWS IAM, Lambda, API Gateway, DynamoDB, SQS, EventBridge, S3, CloudFormation with YAML, CodePipeline, CloudWatch, Docker, CI/CD, Git</dd></div>
+        </dl>
+      </section>
+    </main>
+  </body>
+</html>

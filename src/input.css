@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #07100b;
+  --color-panel: #0d1a12;
+  --color-green: #62dc8f;
+  --color-gold: #d5ae58;
+  --color-paper: #f4f2e9;
+  --color-muted: #a6b5aa;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    background:
+      radial-gradient(circle at 80% 0%, rgb(98 220 143 / 0.08), transparent 32rem),
+      #07100b;
+  }
+
+  ::selection {
+    color: #07100b;
+    background: #62dc8f;
+  }
+
+  :focus-visible {
+    outline: 2px solid #d5ae58;
+    outline-offset: 4px;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-5xl px-6 sm:px-10;
+  }
+
+  .section {
+    @apply py-20 sm:py-28;
+  }
+
+  .eyebrow {
+    @apply font-mono text-xs uppercase tracking-[0.2em] text-gold;
+  }
+
+  .section-title {
+    @apply mt-3 text-3xl font-semibold tracking-tight text-paper sm:text-4xl;
+  }
+
+  .button {
+    @apply inline-flex items-center justify-center rounded-full border border-green bg-green px-5 py-3 text-sm font-semibold text-ink transition hover:-translate-y-0.5 hover:bg-transparent hover:text-green;
+  }
+
+  .button-secondary {
+    @apply border-gold bg-transparent text-gold hover:bg-gold hover:text-ink;
+  }
+
+  .card {
+    @apply rounded-2xl border border-white/10 bg-panel p-6 transition hover:-translate-y-1 hover:border-green/40;
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition:
+      opacity 600ms ease,
+      transform 600ms ease;
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
